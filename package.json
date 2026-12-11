@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/prepare-pages.mjs",
+    "build:next": "next build",
     "start": "next start",
     "preview": "npx --yes serve out -l 3001",
     "lint": "next lint"
