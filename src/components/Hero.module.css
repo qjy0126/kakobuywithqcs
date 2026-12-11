@@ -1,0 +1,56 @@
+.hero {
+  padding: 2.5rem 0 1rem;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 auto 1rem;
+  max-width: 18ch;
+  font-size: clamp(1.7rem, 5vw, 2.6rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.lead {
+  margin: 0 auto 1.4rem;
+  max-width: 40rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  box-shadow: 0 10px 24px rgba(225, 29, 46, 0.28);
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.cta:hover {
+  background: var(--red-dark);
+  transform: translateY(-1px);
+}
+
+.tip {
+  margin: 1.1rem auto 0;
+  max-width: 40rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.tip a {
+  color: var(--link);
+  font-weight: 600;
+}
+
+.tip strong {
+  color: var(--red);
+}

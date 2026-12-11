@@ -1,0 +1,46 @@
+.panel {
+  background:
+    linear-gradient(135deg, rgba(225, 29, 46, 0.08), rgba(37, 99, 235, 0.06)),
+    #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.75rem;
+}
+
+.panel h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.35rem;
+}
+
+.panel p {
+  margin: 0 0 0.75rem;
+}
+
+.panel strong {
+  color: var(--red);
+  letter-spacing: 0.04em;
+}
+
+.panel ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+}
+
+.panel a {
+  color: var(--link);
+  font-weight: 700;
+}
+
+.cta {
+  display: inline-flex;
+  margin-top: 1rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff !important;
+  font-weight: 800;
+}

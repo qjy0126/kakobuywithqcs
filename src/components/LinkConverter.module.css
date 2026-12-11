@@ -1,0 +1,30 @@
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  border-left: 3px solid var(--red);
+  background: #fff;
+  border-radius: 0 12px 12px 0;
+  padding: 1rem 1.1rem;
+  border-top: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+@media (min-width: 800px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,38 @@
+.media {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.18), transparent 40%),
+    linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.25));
+  pointer-events: none;
+}
+
+.media span {
+  position: relative;
+  z-index: 1;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.square {
+  aspect-ratio: 1 / 1;
+}
+
+.wide {
+  aspect-ratio: 16 / 9;
+}

@@ -1,0 +1,24 @@
+.prose {
+  max-width: 720px;
+}
+
+.prose h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+  letter-spacing: -0.03em;
+}
+
+.prose h2 {
+  margin: 1.75rem 0 0.6rem;
+  font-size: 1.15rem;
+}
+
+.prose p {
+  color: var(--muted);
+}
+
+.prose code {
+  background: var(--wash);
+  padding: 0.1rem 0.35rem;
+  border-radius: 6px;
+}
