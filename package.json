@@ -8,7 +8,8 @@
     "build:next": "next build",
     "start": "next start",
     "preview": "npx --yes serve out -l 3001",
-    "lint": "next lint"
+    "lint": "next lint",
+    "deploy": "wrangler deploy"
   },
   "dependencies": {
     "next": "^15.1.0",
@@ -21,6 +22,7 @@
     "@types/react-dom": "^19.0.0",
     "eslint": "^9.16.0",
     "eslint-config-next": "^15.1.0",
-    "typescript": "^5.7.0"
+    "typescript": "^5.7.0",
+    "wrangler": "4.45.0"
   }
 }

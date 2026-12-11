@@ -1,0 +1,8 @@
+name = "kakobuywithqcs"
+compatibility_date = "2026-12-11"
+
+# Static site for kakobuywithqcs.com — GitHub: qjy0126/kakobuywithqcs
+[assets]
+directory = "./html"
+not_found_handling = "none"
+html_handling = "auto-trailing-slash"
