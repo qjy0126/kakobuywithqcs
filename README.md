@@ -2,19 +2,30 @@
 
 English static catalog site for **Kakobuy Spreadsheet with QCS**.
 
-Production site lives in **`html/`**. Product photos load from the `kakobuyqcsheets` CDN.
+Production site lives in **`html/`**. `npm run build` copies it to **`out/`** for deploy.
 
-## Deploy (Cloudflare Workers assets)
+## Cloudflare dashboard settings (important)
+
+Your last deploy failed because **Deploy command** was `npx wrangler deploy` (Workers).  
+This repo is a **Pages** project — use Pages deploy instead:
+
+| Setting | Value |
+| --- | --- |
+| Build command | `npm run build` |
+| Deploy command | `npx wrangler pages deploy out --project-name=kakobuywithqcs --commit-dirty=true` |
+| Root directory | `/` |
+
+Then **Retry deployment**.
+
+## Local
 
 ```bash
 npm install
-npm run deploy
+npx --yes serve html -l 8765
 ```
 
-Live: https://kakobuywithqcs.qq977180510.workers.dev
-
-## Local preview
+## Manual deploy
 
 ```bash
-npx --yes serve html -l 8765
+npm run deploy
 ```
