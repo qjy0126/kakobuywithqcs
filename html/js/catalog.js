@@ -175184,19 +175184,33 @@ KF.products = [
 (function () {
   const cover = {};
   const prefer = {
-    other: "img/products/7770013729.webp",
+    shoes: "img/products/7918939537.webp",
     jackets: "img/products/7769942627.webp",
-    underwear: "img/products/7873919895.webp",
-    shoes: "img/products/7872740369.webp",
     hoodies: "img/products/7870651069.webp",
+    "t-shirts": "img/products/7921727994.webp",
+    sets: "img/products/7920109953.webp",
+    pants: "img/products/7919074157.webp",
+    "pants-shorts": "img/products/7919074157.webp",
+    shorts: "img/products/7923045672.webp",
+    headwear: "img/products/7922280206.webp",
+    bags: "img/products/7922978882.webp",
+    accessories: "img/products/7921728194.webp",
+    underwear: "img/products/7873919895.webp",
+    other: "img/products/7770013729.webp",
+    "other-stuff": "img/products/7770013729.webp",
   };
   KF.products.forEach(function (p) {
     if (!cover[p.category]) cover[p.category] = p.image;
   });
-  KF.categories.forEach(function (c) {
+  const cats = KF.categories || window.CATEGORIES || [];
+  cats.forEach(function (c) {
+    const key = c.catalogSlug || c.slug;
     if (prefer[c.slug]) c.image = prefer[c.slug];
+    else if (prefer[key]) c.image = prefer[key];
+    else if (cover[key]) c.image = cover[key];
     else if (cover[c.slug]) c.image = cover[c.slug];
   });
   KF.allProductImage = "img/products/7784475023.webp";
+  window.ALL_PRODUCT_IMAGE = KF.allProductImage;
   if (KF.applyExtraCategories) KF.applyExtraCategories();
 })();

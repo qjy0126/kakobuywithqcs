@@ -319,6 +319,7 @@ window.HOME_CATEGORY_ORDER = [
 ];
 
 window.ALL_PRODUCT_IMAGE = "img/cats/other.png";
+KF.categories = window.CATEGORIES;
 
 window.PRODUCTS = [];
 
