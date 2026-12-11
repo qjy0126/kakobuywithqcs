@@ -2,30 +2,34 @@
 
 English static catalog site for **Kakobuy Spreadsheet with QCS**.
 
-Production site lives in **`html/`**. `npm run build` copies it to **`out/`** for deploy.
+Production site lives in **`html/`**.
 
-## Cloudflare dashboard settings (important)
+## Live
 
-Your last deploy failed because **Deploy command** was `npx wrangler deploy` (Workers).  
-This repo is a **Pages** project — use Pages deploy instead:
+https://kakobuywithqcs.qq977180510.workers.dev
+
+## Deploy
+
+This project is a **Cloudflare Worker (static assets)**.
+
+```bash
+npm install
+npx wrangler deploy
+```
+
+### Cloudflare Git Builds settings
 
 | Setting | Value |
 | --- | --- |
 | Build command | `npm run build` |
-| Deploy command | `npx wrangler pages deploy out --project-name=kakobuywithqcs --commit-dirty=true` |
+| Deploy command | `npx wrangler deploy` |
 | Root directory | `/` |
 
-Then **Retry deployment**.
+`npm run build` only copies `html/` → `out/` for Pages experiments.  
+Worker deploy serves **`html/`** via `wrangler.toml` `[assets]`.
 
-## Local
+## Local preview
 
 ```bash
-npm install
 npx --yes serve html -l 8765
-```
-
-## Manual deploy
-
-```bash
-npm run deploy
 ```

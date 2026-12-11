@@ -137,7 +137,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "shoes",
     tone: "#1f2937",
-    image: "img/products/7918494887.webp",
+    image: "img/cats/shoes.png",
     blurb: "Sneakers and shoes with USD prices and QC previews.",
   },
   {
@@ -146,7 +146,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "t-shirts",
     tone: "#9f1239",
-    image: "img/products/7918360653.webp",
+    image: "img/cats/t-shirts.png",
     blurb: "Graphic tees and essentials.",
   },
   {
@@ -155,7 +155,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "sets",
     tone: "#1e3a8a",
-    image: "img/products/7920109953.webp",
+    image: "img/cats/sets.png",
     blurb: "Tracksuits and matching sets.",
   },
   {
@@ -164,7 +164,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "underwear",
     tone: "#44403c",
-    image: "img/products/7725947143.webp",
+    image: "img/cats/other.png",
     blurb: "Basics and extras.",
   },
   {
@@ -173,7 +173,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "hoodies",
     tone: "#1c1917",
-    image: "img/products/7918680061.webp",
+    image: "img/cats/hoodies.png",
     blurb: "Hoodies and sweaters.",
   },
   {
@@ -182,7 +182,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "jackets",
     tone: "#365314",
-    image: "img/products/7921556062.webp",
+    image: "img/cats/jackets.png",
     blurb: "Jackets and vests.",
   },
   {
@@ -191,7 +191,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "jersey",
     tone: "#14532d",
-    image: "img/products/7725949191.webp",
+    image: "img/cats/other.png",
     blurb: "Jerseys and kits.",
   },
   {
@@ -200,7 +200,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "pants",
     tone: "#78350f",
-    image: "img/products/7923045672.webp",
+    image: "img/cats/pants.png",
     blurb: "Pants finds (shorts also available).",
   },
   {
@@ -209,7 +209,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "pants",
     tone: "#1e3a5f",
-    image: "img/products/7923045672.webp",
+    image: "img/cats/pants.png",
     blurb: "Denim and pants finds.",
   },
   {
@@ -218,7 +218,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "other",
     tone: "#334155",
-    image: "img/products/7918069753.webp",
+    image: "img/cats/other.png",
     blurb: "Small essentials.",
   },
   {
@@ -227,7 +227,7 @@ window.CATEGORIES = [
     group: "lifestyle",
     catalogSlug: "accessories",
     tone: "#7c2d12",
-    image: "img/products/7919992103.webp",
+    image: "img/cats/accessories.png",
     blurb: "Accessories and everyday carry.",
   },
   {
@@ -236,7 +236,7 @@ window.CATEGORIES = [
     group: "lifestyle",
     catalogSlug: "headwear",
     tone: "#0f172a",
-    image: "img/products/7922280206.webp",
+    image: "img/cats/headwear.png",
     blurb: "Caps and headwear.",
   },
   {
@@ -245,7 +245,7 @@ window.CATEGORIES = [
     group: "lifestyle",
     catalogSlug: "accessories",
     tone: "#7c2d12",
-    image: "img/products/7919992103.webp",
+    image: "img/cats/bags.png",
     blurb: "Bags and packs (under Accessories in catalog).",
   },
   {
@@ -254,7 +254,7 @@ window.CATEGORIES = [
     group: "apparel",
     catalogSlug: "pants",
     tone: "#1e40af",
-    image: "img/products/7923045672.webp",
+    image: "img/cats/shorts.png",
     blurb: "Shorts and bottoms from the pants lane.",
   },
   {
@@ -263,7 +263,7 @@ window.CATEGORIES = [
     group: "lifestyle",
     catalogSlug: "glasses",
     tone: "#27272a",
-    image: "img/products/7919992103.webp",
+    image: "img/cats/accessories.png",
     blurb: "Eyewear finds.",
   },
   {
@@ -272,7 +272,7 @@ window.CATEGORIES = [
     group: "lifestyle",
     catalogSlug: "watches",
     tone: "#0c4a6e",
-    image: "img/products/7921064186.webp",
+    image: "img/cats/accessories.png",
     blurb: "Watch finds.",
   },
   {
@@ -281,7 +281,7 @@ window.CATEGORIES = [
     group: "lifestyle",
     catalogSlug: "perfume",
     tone: "#4c1d95",
-    image: "img/products/7918069753.webp",
+    image: "img/cats/other.png",
     blurb: "Fragrance finds.",
   },
   {
@@ -290,7 +290,7 @@ window.CATEGORIES = [
     group: "lifestyle",
     catalogSlug: "bricks",
     tone: "#b91c1c",
-    image: "img/products/7918069753.webp",
+    image: "img/cats/other.png",
     blurb: "Hobby finds.",
   },
   {
@@ -299,7 +299,7 @@ window.CATEGORIES = [
     group: "lifestyle",
     catalogSlug: "other",
     tone: "#155e75",
-    image: "img/products/7918069753.webp",
+    image: "img/cats/other.png",
     blurb: "Lifestyle extras.",
   },
 ];
@@ -318,7 +318,7 @@ window.HOME_CATEGORY_ORDER = [
   "other-stuff",
 ];
 
-window.ALL_PRODUCT_IMAGE = "img/products/7769821047.webp";
+window.ALL_PRODUCT_IMAGE = "img/cats/other.png";
 
 window.PRODUCTS = [];
 

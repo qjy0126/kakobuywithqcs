@@ -9,7 +9,8 @@
     "start": "next start",
     "preview": "npx --yes serve html -l 3001",
     "lint": "next lint",
-    "deploy": "npm run build && wrangler pages deploy out --project-name=kakobuywithqcs --commit-dirty=true"
+    "deploy": "wrangler deploy",
+    "deploy:pages": "npm run build && wrangler pages deploy out --project-name=kakobuywithqcs --commit-dirty=true"
   },
   "dependencies": {
     "next": "^15.1.0",

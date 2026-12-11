@@ -1,13 +1,8 @@
-# Used for local `wrangler` / Workers assets experiments.
-# Cloudflare Pages Git deploys should use:
-#   npx wrangler pages deploy out --project-name=kakobuywithqcs
 name = "kakobuywithqcs"
 compatibility_date = "2026-12-11"
 
+# Static assets for Workers deploy (Git Builds should use: npx wrangler deploy)
 [assets]
 directory = "./html"
 not_found_handling = "none"
 html_handling = "auto-trailing-slash"
-
-# Pages output dir when using Workers Builds + pages deploy
-pages_build_output_dir = "out"
